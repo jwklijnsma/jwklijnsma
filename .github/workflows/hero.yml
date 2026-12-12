@@ -35,11 +35,11 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- '*.svg'; then
+          git add hero-*.svg
+          if git diff --cached --quiet; then
             echo "no change"; exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add hero-*.svg
           git commit -m "chore: re-render hero"
           git push
