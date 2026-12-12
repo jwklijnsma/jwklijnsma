@@ -107,6 +107,71 @@ def fetch(login: str, token: str) -> dict:
     }
 
 
+UA = {"User-Agent": "profile-hero-renderer"}
+
+
+def public_calendar(login: str) -> list[tuple[str, int]]:
+    """Read the public contribution calendar from the profile page.
+
+    It includes private contributions when "Private contributions" is on in
+    the profile settings, which the workflow token cannot see through GraphQL.
+    """
+    import re
+    req = urllib.request.Request(f"https://github.com/users/{login}/contributions", headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        html = resp.read().decode("utf-8", "replace")
+    ids: dict[str, str] = {}
+    for tag in re.findall(r"<td\b[^>]*\bdata-date=[^>]*>", html):
+        date = re.search(r'data-date="([\d-]+)"', tag)
+        cid = re.search(r'\bid="([^"]+)"', tag)
+        if date and cid:
+            ids[cid.group(1)] = date.group(1)
+    days: dict[str, int] = {}
+    for tag, text in re.findall(r"(<tool-tip\b[^>]*>)([^<]*)</tool-tip>", html):
+        target = re.search(r'\bfor="([^"]+)"', tag)
+        if not target or target.group(1) not in ids:
+            continue
+        m = re.match(r"\s*(No|[\d,]+) contributions?", text)
+        if m:
+            days[ids[target.group(1)]] = 0 if m.group(1) == "No" else int(m.group(1).replace(",", ""))
+    return sorted(days.items())
+
+
+def search_count(token: str, q: str, kind: str = "issues") -> int | None:
+    from urllib.parse import quote
+    req = urllib.request.Request(
+        f"https://api.github.com/search/{kind}?per_page=1&q={quote(q)}",
+        headers={**UA, "Authorization": f"bearer {token}", "Accept": "application/vnd.github+json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.load(resp)["total_count"]
+    except Exception as e:  # search is a nice-to-have; never fail the render on it
+        print(f"search failed for {q!r}: {e}", file=sys.stderr)
+        return None
+
+
+def enrich(raw: dict, login: str, token: str) -> dict:
+    """Replace token-limited numbers with fuller public ones where we can."""
+    try:
+        cal = public_calendar(login)
+        if len(cal) > 300 and sum(c for _, c in cal) >= sum(c for _, c in raw["days"]):
+            raw["days"] = cal
+    except Exception as e:
+        print(f"public calendar unavailable, keeping API calendar: {e}", file=sys.stderr)
+    since = (dt.date.today() - dt.timedelta(days=365)).isoformat()
+    for key, q, kind in (
+        ("prs", f"author:{login} type:pr created:>={since}", "issues"),
+        ("issues", f"author:{login} type:issue created:>={since}", "issues"),
+        ("reviews", f"reviewed-by:{login} -author:{login} type:pr updated:>={since}", "issues"),
+        ("commits", f"author:{login} author-date:>={since}", "commits"),
+    ):
+        n = search_count(token, q, kind)
+        if n is not None and n > raw.get(key, 0):
+            raw[key] = n
+    return raw
+
+
 def derive(d: dict, today: dt.date) -> dict:
     days = sorted(d["days"])
     counts = [c for _, c in days]
@@ -305,7 +370,7 @@ def main() -> int:
         if not token or not args.user:
             print("need --user and GITHUB_TOKEN", file=sys.stderr)
             return 2
-        raw = fetch(args.user, token)
+        raw = enrich(fetch(args.user, token), args.user, token)
         if args.save:
             with open(args.save, "w") as f:
                 json.dump(raw, f, indent=1)
