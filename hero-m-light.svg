@@ -10,15 +10,15 @@
 <text x="22" y="97" class="k">TOP REPOS</text>
 <text x="118" y="97" class="v">shift-mox ★10  labscout ★4  helmreview ★3</text>
 <text x="22" y="118" class="k">LAST YEAR</text>
-<text x="118" y="118" class="v">1,397 contributions on 42 days</text>
+<text x="118" y="118" class="v">1,398 contributions on 42 days</text>
 <text x="22" y="139" class="k">BREAKDOWN</text>
-<text x="118" y="139" class="v">1,039 commits  308 PRs  0 reviews  5 issues</text>
+<text x="118" y="139" class="v">1,039 commits  309 PRs  0 reviews  5 issues</text>
 <text x="22" y="160" class="k">STREAK</text>
 <text x="118" y="160" class="v">11 d now  ·  best 13 d</text>
 <text x="22" y="181" class="k">BUSIEST</text>
 <text x="118" y="181" class="v">145 on 2026-11-23</text>
 <text x="22" y="202" class="k">MOMENTUM</text>
-<text x="118" y="202" class="v">1,220 in 30 d  ·  34 repos pushed</text>
+<text x="118" y="202" class="v">1,221 in 30 d  ·  34 repos pushed</text>
 <text x="22" y="223" class="k">ON GITHUB</text>
 <text x="118" y="223" class="v">since 2017</text>
 <text x="22" y="262" class="k">CONTRIBUTIONS PER WEEK</text>
@@ -78,7 +78,7 @@
 <rect x="500.5" y="316.9" width="6.8" height="53.1" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="510.3" y="274.0" width="6.8" height="96.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="520.0" y="318.8" width="6.8" height="51.2" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="529.7" y="329.3" width="6.8" height="40.7" rx="1" fill="#bc4c00" opacity="1"/>
+<rect x="529.7" y="329.1" width="6.8" height="40.9" rx="1" fill="#bc4c00" opacity="1"/>
 <line x1="22" y1="370" x2="538" y2="370" stroke="#d0d7de"/>
 <text x="22" y="385" class="s">52 weeks ago</text>
 <text x="538" y="385" class="s" text-anchor="end">this week</text>
