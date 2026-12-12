@@ -1,0 +1,45 @@
+name: hero
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # nightly, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/render_hero.py", ".github/workflows/hero.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hero
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render hero from the GitHub API
+        env:
+          # PROFILE_TOKEN is optional: a read-only PAT also counts private
+          # contributions. Without it the built-in token sees public data only.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/render_hero.py --user "${{ github.repository_owner }}" --out .
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- '*.svg'; then
+            echo "no change"; exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hero-*.svg
+          git commit -m "chore: re-render hero"
+          git push
