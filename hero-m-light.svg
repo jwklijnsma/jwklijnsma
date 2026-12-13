@@ -3,22 +3,22 @@
 <rect x="0.5" y="0.5" width="559" height="449" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle class="live" cx="27" cy="29" r="5" fill="#1a7f37"/>
 <text x="40" y="34" class="h">jwklijnsma</text>
-<text x="144" y="34" class="s">data as of 2026-12-12 · rendered from the GitHub API</text>
+<text x="144" y="34" class="s">data as of 2026-12-13 · rendered from the GitHub API</text>
 <line x1="22" y1="46" x2="538" y2="46" stroke="#d0d7de"/>
 <text x="22" y="76" class="k">PROFILE</text>
 <text x="118" y="76" class="v">34 public repos  ★26  ⑂4  3 followers</text>
 <text x="22" y="97" class="k">TOP REPOS</text>
 <text x="118" y="97" class="v">shift-mox ★10  labscout ★4  helmreview ★3</text>
 <text x="22" y="118" class="k">LAST YEAR</text>
-<text x="118" y="118" class="v">2,470 contributions on 56 days</text>
+<text x="118" y="118" class="v">2,510 contributions on 57 days</text>
 <text x="22" y="139" class="k">BREAKDOWN</text>
-<text x="118" y="139" class="v">1,043 commits  309 PRs  0 reviews  5 issues</text>
+<text x="118" y="139" class="v">1,063 commits  316 PRs  0 reviews  5 issues</text>
 <text x="22" y="160" class="k">STREAK</text>
-<text x="118" y="160" class="v">11 d now  ·  best 14 d</text>
+<text x="118" y="160" class="v">12 d now  ·  best 14 d</text>
 <text x="22" y="181" class="k">BUSIEST</text>
 <text x="118" y="181" class="v">487 on 2026-11-29</text>
 <text x="22" y="202" class="k">MOMENTUM</text>
-<text x="118" y="202" class="v">2,194 in 30 d  ·  34 repos pushed</text>
+<text x="118" y="202" class="v">2,234 in 30 d  ·  33 repos pushed</text>
 <text x="22" y="223" class="k">ON GITHUB</text>
 <text x="118" y="223" class="v">since 2017</text>
 <text x="22" y="262" class="k">CONTRIBUTIONS PER WEEK</text>
@@ -34,32 +34,32 @@
 <rect x="72.1" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="81.9" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="91.6" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="101.3" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="111.1" y="367.9" width="6.8" height="2.1" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="120.8" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="101.3" y="367.9" width="6.8" height="2.1" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="111.1" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="120.8" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="130.6" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="140.3" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="150.0" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="140.3" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="150.0" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="159.8" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="169.5" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
+<rect x="169.5" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="179.2" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="189.0" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="198.7" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="198.7" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="208.4" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="218.2" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="227.9" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="218.2" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="227.9" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="237.6" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="247.4" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="257.1" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="247.4" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="257.1" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="266.9" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="276.6" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="286.3" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="296.1" y="366.5" width="6.8" height="3.5" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="286.3" y="366.5" width="6.8" height="3.5" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="296.1" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="305.8" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="315.5" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="325.3" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="335.0" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="344.7" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="335.0" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="344.7" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="354.5" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="364.2" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="374.0" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
@@ -70,15 +70,15 @@
 <rect x="422.6" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="432.4" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
 <rect x="442.1" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
-<rect x="451.8" y="369.0" width="6.8" height="1" fill="#d8dee4"/>
+<rect x="451.8" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="461.6" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="471.3" y="368.0" width="6.8" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="481.0" y="366.1" width="6.8" height="3.9" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="490.8" y="350.6" width="6.8" height="19.4" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="500.5" y="319.3" width="6.8" height="50.7" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="510.3" y="274.0" width="6.8" height="96.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="520.0" y="276.5" width="6.8" height="93.5" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="529.7" y="322.3" width="6.8" height="47.7" rx="1" fill="#bc4c00" opacity="1"/>
+<rect x="471.3" y="366.1" width="6.8" height="3.9" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="481.0" y="350.6" width="6.8" height="19.4" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="490.8" y="319.3" width="6.8" height="50.7" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="500.5" y="274.0" width="6.8" height="96.0" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="510.3" y="276.5" width="6.8" height="93.5" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="520.0" y="317.2" width="6.8" height="52.8" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="529.7" y="368.0" width="6.8" height="2.0" rx="1" fill="#bc4c00" opacity="1"/>
 <line x1="22" y1="370" x2="538" y2="370" stroke="#d0d7de"/>
 <text x="22" y="385" class="s">52 weeks ago</text>
 <text x="538" y="385" class="s" text-anchor="end">this week</text>
