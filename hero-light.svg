@@ -3,22 +3,22 @@
 <rect x="0.5" y="0.5" width="999" height="270" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle class="live" cx="27" cy="29" r="5" fill="#1a7f37"/>
 <text x="40" y="34" class="h">jwklijnsma</text>
-<text x="144" y="34" class="s">data as of 2026-12-13 · rendered from the GitHub API</text>
+<text x="144" y="34" class="s">data as of 2026-12-14 · rendered from the GitHub API</text>
 <line x1="22" y1="46" x2="978" y2="46" stroke="#d0d7de"/>
 <text x="22" y="76" class="k">PROFILE</text>
-<text x="118" y="76" class="v">34 public repos  ★26  ⑂4  3 followers</text>
+<text x="118" y="76" class="v">34 public repos  ★27  ⑂4  3 followers</text>
 <text x="22" y="97" class="k">TOP REPOS</text>
-<text x="118" y="97" class="v">shift-mox ★10  labscout ★4  helmreview ★3</text>
+<text x="118" y="97" class="v">shift-mox ★10  labscout ★4  wireguard ★4</text>
 <text x="22" y="118" class="k">LAST YEAR</text>
-<text x="118" y="118" class="v">2,559 contributions on 57 days</text>
+<text x="118" y="118" class="v">2,595 contributions on 58 days</text>
 <text x="22" y="139" class="k">BREAKDOWN</text>
-<text x="118" y="139" class="v">1,082 commits  327 PRs  0 reviews  6 issues</text>
+<text x="118" y="139" class="v">1,095 commits  342 PRs  0 reviews  7 issues</text>
 <text x="22" y="160" class="k">STREAK</text>
-<text x="118" y="160" class="v">12 d now  ·  best 14 d</text>
+<text x="118" y="160" class="v">13 d now  ·  best 14 d</text>
 <text x="22" y="181" class="k">BUSIEST</text>
 <text x="118" y="181" class="v">487 on 2026-11-29</text>
 <text x="22" y="202" class="k">MOMENTUM</text>
-<text x="118" y="202" class="v">2,283 in 30 d  ·  33 repos pushed</text>
+<text x="118" y="202" class="v">2,317 in 30 d  ·  33 repos pushed</text>
 <text x="22" y="223" class="k">ON GITHUB</text>
 <text x="118" y="223" class="v">since 2017</text>
 <text x="560" y="68" class="k">CONTRIBUTIONS PER WEEK</text>
@@ -78,7 +78,7 @@
 <rect x="947.6" y="80.0" width="5.5" height="104.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="955.5" y="82.7" width="5.5" height="101.3" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="963.4" y="126.7" width="5.5" height="57.3" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="971.3" y="177.0" width="5.5" height="7.0" rx="1" fill="#bc4c00" opacity="1"/>
+<rect x="971.3" y="171.9" width="5.5" height="12.1" rx="1" fill="#bc4c00" opacity="1"/>
 <line x1="560" y1="184" x2="978" y2="184" stroke="#d0d7de"/>
 <text x="560" y="199" class="s">52 weeks ago</text>
 <text x="978" y="199" class="s" text-anchor="end">this week</text>
