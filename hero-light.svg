@@ -3,22 +3,22 @@
 <rect x="0.5" y="0.5" width="999" height="270" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle class="live" cx="27" cy="29" r="5" fill="#1a7f37"/>
 <text x="40" y="34" class="h">jwklijnsma</text>
-<text x="144" y="34" class="s">data as of 2026-12-22 · rendered from the GitHub API</text>
+<text x="144" y="34" class="s">data as of 2026-12-23 · rendered from the GitHub API</text>
 <line x1="22" y1="46" x2="978" y2="46" stroke="#d0d7de"/>
 <text x="22" y="76" class="k">PROFILE</text>
 <text x="118" y="76" class="v">37 public repos  ★28  ⑂4  3 followers</text>
 <text x="22" y="97" class="k">TOP REPOS</text>
 <text x="118" y="97" class="v">shift-mox ★11  labscout ★4  wireguard ★4</text>
 <text x="22" y="118" class="k">LAST YEAR</text>
-<text x="118" y="118" class="v">3,504 contributions on 66 days</text>
+<text x="118" y="118" class="v">3,544 contributions on 67 days</text>
 <text x="22" y="139" class="k">BREAKDOWN</text>
-<text x="118" y="139" class="v">1,620 commits  571 PRs  0 reviews  8 issues</text>
+<text x="118" y="139" class="v">1,644 commits  576 PRs  0 reviews  8 issues</text>
 <text x="22" y="160" class="k">STREAK</text>
-<text x="118" y="160" class="v">21 d now  ·  best 21 d</text>
+<text x="118" y="160" class="v">22 d now  ·  best 22 d</text>
 <text x="22" y="181" class="k">BUSIEST</text>
 <text x="118" y="181" class="v">487 on 2026-11-29</text>
 <text x="22" y="202" class="k">MOMENTUM</text>
-<text x="118" y="202" class="v">2,829 in 30 d  ·  36 repos pushed</text>
+<text x="118" y="202" class="v">2,714 in 30 d  ·  36 repos pushed</text>
 <text x="22" y="223" class="k">ON GITHUB</text>
 <text x="118" y="223" class="v">since 2017</text>
 <text x="560" y="68" class="k">CONTRIBUTIONS PER WEEK</text>
@@ -78,25 +78,25 @@
 <rect x="947.6" y="83.4" width="5.5" height="100.6" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="955.5" y="124.9" width="5.5" height="59.1" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="963.4" y="80.0" width="5.5" height="104.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="971.3" y="149.7" width="5.5" height="34.3" rx="1" fill="#bc4c00" opacity="1"/>
+<rect x="971.3" y="144.0" width="5.5" height="40.0" rx="1" fill="#bc4c00" opacity="1"/>
 <line x1="560" y1="184" x2="978" y2="184" stroke="#d0d7de"/>
 <text x="560" y="199" class="s">52 weeks ago</text>
 <text x="978" y="199" class="s" text-anchor="end">this week</text>
 <text x="560" y="218" class="k">LANGUAGES · BY REPO</text>
-<rect x="560.0" y="227" width="237.4" height="8" rx="2" fill="#3572A5"/>
-<rect x="798.9" y="227" width="70.2" height="8" rx="2" fill="#89e051"/>
-<rect x="870.5" y="227" width="58.2" height="8" rx="2" fill="#00ADD8"/>
-<rect x="930.2" y="227" width="22.4" height="8" rx="2" fill="#4F5D95"/>
-<rect x="954.1" y="227" width="10.4" height="8" rx="2" fill="#384d54"/>
-<rect x="966.1" y="227" width="10.4" height="8" rx="2" fill="#dea584"/>
+<rect x="560.0" y="227" width="225.4" height="8" rx="2" fill="#3572A5"/>
+<rect x="786.9" y="227" width="70.2" height="8" rx="2" fill="#89e051"/>
+<rect x="858.6" y="227" width="58.2" height="8" rx="2" fill="#00ADD8"/>
+<rect x="918.3" y="227" width="22.4" height="8" rx="2" fill="#dea584"/>
+<rect x="942.2" y="227" width="22.4" height="8" rx="2" fill="#4F5D95"/>
+<rect x="966.1" y="227" width="10.4" height="8" rx="2" fill="#384d54"/>
 <circle cx="564" cy="247" r="4" fill="#3572A5"/>
-<text x="572" y="251" class="s">Python 57%</text>
+<text x="572" y="251" class="s">Python 54%</text>
 <circle cx="660" cy="247" r="4" fill="#89e051"/>
 <text x="668" y="251" class="s">Shell 17%</text>
 <circle cx="749" cy="247" r="4" fill="#00ADD8"/>
 <text x="757" y="251" class="s">Go 14%</text>
-<circle cx="817" cy="247" r="4" fill="#4F5D95"/>
-<text x="825" y="251" class="s">PHP 6%</text>
-<circle cx="885" cy="247" r="4" fill="#384d54"/>
-<text x="893" y="251" class="s">Dockerfile 3%</text>
+<circle cx="817" cy="247" r="4" fill="#dea584"/>
+<text x="825" y="251" class="s">Rust 6%</text>
+<circle cx="892" cy="247" r="4" fill="#4F5D95"/>
+<text x="900" y="251" class="s">PHP 6%</text>
 </svg>
