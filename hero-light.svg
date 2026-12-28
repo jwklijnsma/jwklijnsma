@@ -3,26 +3,26 @@
 <rect x="0.5" y="0.5" width="999" height="270" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle class="live" cx="27" cy="29" r="5" fill="#1a7f37"/>
 <text x="40" y="34" class="h">jwklijnsma</text>
-<text x="144" y="34" class="s">data as of 2026-12-27 · rendered from the GitHub API</text>
+<text x="144" y="34" class="s">data as of 2026-12-28 · rendered from the GitHub API</text>
 <line x1="22" y1="46" x2="978" y2="46" stroke="#d0d7de"/>
 <text x="22" y="76" class="k">PROFILE</text>
 <text x="118" y="76" class="v">38 public repos  ★28  ⑂4  3 followers</text>
 <text x="22" y="97" class="k">TOP REPOS</text>
 <text x="118" y="97" class="v">shift-mox ★11  labscout ★4  wireguard ★4</text>
 <text x="22" y="118" class="k">LAST YEAR</text>
-<text x="118" y="118" class="v">4,085 contributions on 71 days</text>
+<text x="118" y="118" class="v">4,176 contributions on 72 days</text>
 <text x="22" y="139" class="k">BREAKDOWN</text>
-<text x="118" y="139" class="v">1,863 commits  685 PRs  0 reviews  9 issues</text>
+<text x="118" y="139" class="v">1,915 commits  695 PRs  0 reviews  9 issues</text>
 <text x="22" y="160" class="k">STREAK</text>
-<text x="118" y="160" class="v">26 d now  ·  best 26 d</text>
+<text x="118" y="160" class="v">27 d now  ·  best 27 d</text>
 <text x="22" y="181" class="k">BUSIEST</text>
 <text x="118" y="181" class="v">487 on 2026-11-29</text>
 <text x="22" y="202" class="k">MOMENTUM</text>
-<text x="118" y="202" class="v">2,814 in 30 d  ·  37 repos pushed</text>
+<text x="118" y="202" class="v">2,781 in 30 d  ·  37 repos pushed</text>
 <text x="22" y="223" class="k">ON GITHUB</text>
 <text x="118" y="223" class="v">since 2017</text>
 <text x="560" y="68" class="k">CONTRIBUTIONS PER WEEK</text>
-<text x="978" y="68" class="s" text-anchor="end">peak 819</text>
+<text x="978" y="68" class="s" text-anchor="end">peak 833</text>
 <line x1="560" y1="158.0" x2="978" y2="158.0" stroke="#eaeef2"/>
 <line x1="560" y1="132.0" x2="978" y2="132.0" stroke="#eaeef2"/>
 <line x1="560" y1="106.0" x2="978" y2="106.0" stroke="#eaeef2"/>
@@ -70,28 +70,27 @@
 <rect x="884.5" y="183.0" width="5.5" height="1" fill="#d8dee4"/>
 <rect x="892.4" y="182.0" width="5.5" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="900.3" y="182.0" width="5.5" height="2.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="908.2" y="180.2" width="5.5" height="3.8" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="916.1" y="165.2" width="5.5" height="18.8" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="924.0" y="135.0" width="5.5" height="49.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="931.9" y="91.2" width="5.5" height="92.8" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="939.7" y="93.6" width="5.5" height="90.4" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="947.6" y="130.9" width="5.5" height="53.1" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="955.5" y="90.5" width="5.5" height="93.5" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="908.2" y="180.3" width="5.5" height="3.7" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="916.1" y="165.5" width="5.5" height="18.5" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="924.0" y="135.8" width="5.5" height="48.2" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="931.9" y="92.7" width="5.5" height="91.3" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="939.7" y="95.1" width="5.5" height="88.9" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="947.6" y="131.8" width="5.5" height="52.2" rx="1" fill="#1a7f37" opacity="1"/>
+<rect x="955.5" y="92.1" width="5.5" height="91.9" rx="1" fill="#1a7f37" opacity="1"/>
 <rect x="963.4" y="80.0" width="5.5" height="104.0" rx="1" fill="#1a7f37" opacity="1"/>
-<rect x="971.3" y="182.0" width="5.5" height="2.0" rx="1" fill="#bc4c00" opacity="1"/>
+<rect x="971.3" y="173.8" width="5.5" height="10.2" rx="1" fill="#bc4c00" opacity="1"/>
 <line x1="560" y1="184" x2="978" y2="184" stroke="#d0d7de"/>
 <text x="560" y="199" class="s">52 weeks ago</text>
 <text x="978" y="199" class="s" text-anchor="end">this week</text>
 <text x="560" y="218" class="k">LANGUAGES · BY REPO</text>
-<rect x="560.0" y="227" width="213.1" height="8" rx="2" fill="#3572A5"/>
-<rect x="774.6" y="227" width="66.3" height="8" rx="2" fill="#89e051"/>
-<rect x="842.4" y="227" width="55.0" height="8" rx="2" fill="#00ADD8"/>
-<rect x="898.9" y="227" width="32.4" height="8" rx="2" fill="#dea584"/>
-<rect x="932.8" y="227" width="21.1" height="8" rx="2" fill="#4F5D95"/>
-<rect x="955.4" y="227" width="9.8" height="8" rx="2" fill="#384d54"/>
-<rect x="966.7" y="227" width="9.8" height="8" rx="2" fill="#A97BFF"/>
+<rect x="560.0" y="227" width="224.4" height="8" rx="2" fill="#3572A5"/>
+<rect x="785.9" y="227" width="66.3" height="8" rx="2" fill="#89e051"/>
+<rect x="853.7" y="227" width="55.0" height="8" rx="2" fill="#00ADD8"/>
+<rect x="910.2" y="227" width="32.4" height="8" rx="2" fill="#dea584"/>
+<rect x="944.1" y="227" width="21.1" height="8" rx="2" fill="#4F5D95"/>
+<rect x="966.7" y="227" width="9.8" height="8" rx="2" fill="#384d54"/>
 <circle cx="564" cy="247" r="4" fill="#3572A5"/>
-<text x="572" y="251" class="s">Python 51%</text>
+<text x="572" y="251" class="s">Python 54%</text>
 <circle cx="660" cy="247" r="4" fill="#89e051"/>
 <text x="668" y="251" class="s">Shell 16%</text>
 <circle cx="749" cy="247" r="4" fill="#00ADD8"/>
